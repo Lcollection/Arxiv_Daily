@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T04:34:34Z",
-  "latest_date": "2026-11-27",
-  "count": 628,
+  "generated_at": "2026-11-29T03:31:51Z",
+  "latest_date": "2026-11-28",
+  "count": 629,
   "endpoints": {
     "latest": "api/latest.json",
     "index": "api/index.json",
@@ -48,7 +48,7 @@
     },
     {
       "page": 7,
-      "count": 28,
+      "count": 29,
       "api_path": "api/index/0007.json"
     }
   ]
