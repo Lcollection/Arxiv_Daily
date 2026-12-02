@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T11:33:05Z",
+  "generated_at": "2026-12-02T18:02:57Z",
   "source": "arxiv",
   "source_label": "arXiv",
-  "count": 631,
+  "count": 632,
   "chunked": true,
   "chunk_key": "dates",
   "page_size": 100,
@@ -41,7 +41,7 @@
     },
     {
       "page": 7,
-      "count": 31,
+      "count": 32,
       "api_path": "api/source/arxiv/0007.json"
     }
   ]
