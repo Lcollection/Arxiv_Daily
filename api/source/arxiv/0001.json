@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T22:02:29Z",
+  "generated_at": "2026-12-04T11:28:49Z",
   "page": 1,
   "page_size": 100,
   "count": 100,
@@ -8,7 +8,7 @@
   "dates": [
     {
       "date": "2026-12-03",
-      "count": 0,
+      "count": 10,
       "api_path": "api/daily/2026-12-03.json",
       "page_path": "daily-papers/2026-12-03-arxiv.md"
     },
