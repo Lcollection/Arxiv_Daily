@@ -2,6 +2,7 @@
 
 | 日期 | 每日汇总 | arXiv | bioRxiv | medRxiv |
 |------|----------|-------|---------|---------|
+| 2026-12-04 | [每日汇总](2026-12-04.md) | [arXiv](2026-12-04-arxiv.md) | [bioRxiv](2026-12-04-biorxiv.md) | [medRxiv](2026-12-04-medrxiv.md) |
 | 2026-12-03 | [每日汇总](2026-12-03.md) | [arXiv](2026-12-03-arxiv.md) | [bioRxiv](2026-12-03-biorxiv.md) | [medRxiv](2026-12-03-medrxiv.md) |
 | 2026-12-02 | [每日汇总](2026-12-02.md) | [arXiv](2026-12-02-arxiv.md) | [bioRxiv](2026-12-02-biorxiv.md) | [medRxiv](2026-12-02-medrxiv.md) |
 | 2026-11-30 | [每日汇总](2026-11-30.md) | [arXiv](2026-11-30-arxiv.md) | [bioRxiv](2026-11-30-biorxiv.md) | [medRxiv](2026-11-30-medrxiv.md) |
