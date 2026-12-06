@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T04:06:00Z",
+  "generated_at": "2026-12-06T03:43:26Z",
   "page": 7,
   "page_size": 100,
-  "count": 34,
-  "total_count": 634,
+  "count": 35,
+  "total_count": 635,
   "dates": [
+    {
+      "date": "2024-10-11",
+      "count": 0,
+      "api_path": "api/daily/2024-10-11.json",
+      "page_path": "daily-papers/2024-10-11-arxiv.md"
+    },
     {
       "date": "2024-10-10",
       "count": 200,
