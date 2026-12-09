@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T08:05:56Z",
+  "generated_at": "2026-12-09T07:30:30Z",
   "source": "biorxiv",
   "source_label": "bioRxiv",
-  "count": 637,
+  "count": 638,
   "chunked": true,
   "chunk_key": "dates",
   "page_size": 100,
@@ -41,7 +41,7 @@
     },
     {
       "page": 7,
-      "count": 37,
+      "count": 38,
       "api_path": "api/source/biorxiv/0007.json"
     }
   ]

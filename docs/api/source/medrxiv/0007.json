@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T08:05:56Z",
+  "generated_at": "2026-12-09T07:30:30Z",
   "page": 7,
   "page_size": 100,
-  "count": 37,
-  "total_count": 637,
+  "count": 38,
+  "total_count": 638,
   "dates": [
+    {
+      "date": "2024-10-14",
+      "count": 31,
+      "api_path": "api/daily/2024-10-14.json",
+      "page_path": "daily-papers/2024-10-14-medrxiv.md"
+    },
     {
       "date": "2024-10-13",
       "count": 43,
