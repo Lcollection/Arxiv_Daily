@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T16:26:46Z",
+  "generated_at": "2026-12-16T10:07:11Z",
   "page": 1,
   "page_size": 100,
   "count": 100,
@@ -8,7 +8,7 @@
   "dates": [
     {
       "date": "2026-12-15",
-      "count": 5,
+      "count": 10,
       "api_path": "api/daily/2026-12-15.json",
       "page_path": "daily-papers/2026-12-15-medrxiv.md"
     },
