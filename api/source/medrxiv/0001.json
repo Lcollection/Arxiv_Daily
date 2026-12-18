@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T03:07:49Z",
+  "generated_at": "2026-12-18T01:59:17Z",
   "page": 1,
   "page_size": 100,
   "count": 100,
-  "total_count": 645,
+  "total_count": 646,
   "dates": [
+    {
+      "date": "2026-12-17",
+      "count": 10,
+      "api_path": "api/daily/2026-12-17.json",
+      "page_path": "daily-papers/2026-12-17-medrxiv.md"
+    },
     {
       "date": "2026-12-16",
       "count": 10,
@@ -599,12 +605,6 @@
       "count": 6,
       "api_path": "api/daily/2026-09-07.json",
       "page_path": "daily-papers/2026-09-07-medrxiv.md"
-    },
-    {
-      "date": "2026-09-06",
-      "count": 6,
-      "api_path": "api/daily/2026-09-06.json",
-      "page_path": "daily-papers/2026-09-06-medrxiv.md"
     }
   ],
   "source": "medrxiv",
