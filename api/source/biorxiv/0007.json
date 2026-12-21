@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T01:42:53Z",
+  "generated_at": "2026-12-21T01:53:48Z",
   "page": 7,
   "page_size": 100,
-  "count": 48,
-  "total_count": 648,
+  "count": 49,
+  "total_count": 649,
   "dates": [
+    {
+      "date": "2024-10-25",
+      "count": 224,
+      "api_path": "api/daily/2024-10-25.json",
+      "page_path": "daily-papers/2024-10-25-biorxiv.md"
+    },
     {
       "date": "2024-10-24",
       "count": 221,
