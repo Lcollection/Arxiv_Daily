@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "source": "medrxiv",
+  "source_label": "medRxiv",
+  "count": 2,
+  "papers": [
+    {
+      "id": "f70223109197243f",
+      "date": "2026-12-20",
+      "source": "medrxiv",
+      "source_label": "medRxiv",
+      "title": "Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Randomized Controlled Experiment with Resting-State fMRI-EEG",
+      "translated_title": "哌甲酯对酒精使用与注意缺陷/多动障碍共病患者酒精渴求的影响：一项结合静息态fMRI-EEG的随机对照实验",
+      "author": "Yu, C.-C.",
+      "summary": "Alcohol use disorder (AUD) frequently co-occurs with attention-deficit/hyperactivity disorder (ADHD). Methylphenidate (MPH) is a common stimulant treatment for ADHD but not often prescribed with comorbid AUD. Given the potential for MPH to normalize reward and cognitive processing, this study examined the effects of acute MPH on alcohol craving and its neural mechanisms in comorbid AUD/ADHD using resting-state fMRI-EEG. Thirty-three young adults with AUD and ADHD participated in a randomized, within-subjects, double-blinded, and placebo-controlled experiment. In two laboratory sessions, participants took a 20-mg oral dose of MPH (immediate release) or placebo in a counterbalanced manner approximately one hour before a resting-state fMRI-EEG scan. Alcohol craving was reported pre- and post-medication. Neural changes were examined with whole-brain functional connectivity (FC) of the bilateral ventral striatum (VS) and EEG alpha power. Compared with placebo, MPH was associated with significantly reduced craving (p = 0.001), as well as decreased VS FC with frontal regions including the bilateral anterior cingulate cortex and superior medial frontal gyrus, and a parietal cluster covering the bilateral precuneus and posterior cingulate cortex. Furthermore, both frontal-striatal and parietal-striatal FC significantly mediated MPH effects on craving. However, EEG alpha power was not influenced by MPH in any region (ps > 0.05). This proof-of-concept study demonstrated reduced craving in young adults with comorbid AUD/ADHD following an acute dose of MPH, which was explained by FC between regions involved in self-referential and reward processing, suggesting MPH-associated normalization of interactions between cognitive and reward systems may aid in decreasing alcohol craving.",
+      "translated_summary": "酒精使用障碍（AUD）常与注意缺陷/多动障碍（ADHD）共病。哌甲酯（MPH）是治疗ADHD的常用兴奋剂，但较少用于共病AUD的患者。鉴于MPH具有使奖赏和认知加工正常化的潜力，本研究采用静息态fMRI-EEG考察急性MPH对共病AUD/ADHD患者酒精渴求的影响及其神经机制。33名患有AUD和ADHD的年轻成人参加了一项随机、被试内、双盲、安慰剂对照实验。在两个实验室 session 中，参与者以平衡顺序在静息态fMRI-EEG扫描前约一小时口服20 mg MPH（速释）或安慰剂。在用药前后报告酒精渴求。通过双侧腹侧纹状体（VS）的全脑功能连接（FC）和EEG alpha功率考察神经变化。与安慰剂相比，MPH与渴求显著降低相关（p = 0.001），并与VS与额叶区域（包括双侧前扣带皮层和内侧额上回）以及覆盖双侧楔前叶和后扣带皮层的顶叶簇的FC降低相关。此外，额叶-纹状体和顶叶-纹状体FC均显著中介了MPH对渴求的效应。然而，MPH未影响任何区域的EEG alpha功率（ps > 0.05）。这项概念验证研究表明，急性剂量MPH可降低共病AUD/ADHD年轻成人的渴求，其机制可由参与自我参照和奖赏加工的区域之间的FC解释，提示MPH相关的认知系统与奖赏系统之间相互作用的正常化可能有助于减少酒精渴求。",
+      "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370265v1.full.pdf",
+      "paper_url": "https://doi.org/10.64898/2026.12.11.26370265",
+      "rank": 1,
+      "published_date": "2026-12-20"
+    },
+    {
+      "id": "7e3264b14b3b66c6",
+      "date": "2026-12-20",
+      "source": "medrxiv",
+      "source_label": "medRxiv",
+      "title": "Intense TP53 pathway selection drives clonal evolution from bone marrow failure to leukemia in ERCC6L2 disease",
+      "translated_title": "强烈的TP53通路选择驱动ERCC6L2疾病中从骨髓衰竭到白血病的克隆演化",
+      "author": "Douglas, S. P. M.",
+      "summary": "ERCC6L2 disease (ED) is an inherited bone marrow failure (BMF) syndrome that progresses almost exclusively to erythroid, TP53-mutated myeloid malignancy, but the somatic evolution underlying the progression in patients is unknown. We characterized the genetic landscape of 29 ED patients with longitudinal sampling, integrating whole-genome and single-cell RNA sequencing, and compared the findings with Shwachman-Diamond syndrome (SDS), another TP53 mutation-prone disease, to delineate somatic evolution across disease stages. ED was defined by early, intense, and recurrent selection of TP53-mutant clones: TP53 mutations were more frequent, more often multiple, and showed steeper age-related expansion than in SDS; all TP53-negative ED patients were children. The burden of multiple TP53 mutations exceeded that of sporadic TP53-mutated myeloid neoplasia and was evident before malignancy. Missense mutations dominated the BMF phase, whereas non-missense mutations were seen in patients with malignancy, consistent with biallelic second hits, marking a stage-dependent shift in p53 inactivation. Beyond TP53, the landscape was strikingly restricted, with PPM1D as the only recurrent driver gene. Notably, despite the DNA-repair function of ERCC6L2, no ED-specific mutational signature emerged; but instead reflected age-associated processes. Malignant progression was accompanied by a complex karyotype, recurrent chromosome 5, 7, and 12p losses enriched in erythroid progenitors, and kataegis, consistent with branched, erythroid-predominant clonal evolution. Our findings establish ED as a paradigm of preleukemic dependency on p53-pathway attenuation. As progression is driven predominantly by p53 and captured longitudinally from the earliest clones, ED offers a model of how TP53-mutated leukemia arises and evolves, with relevance beyond a rare disease.",
+      "translated_summary": "ERCC6L2疾病（ED）是一种遗传性骨髓衰竭（BMF）综合征，几乎只进展为红系、TP53突变的髓系恶性肿瘤，但患者进展背后的体细胞演化尚不清楚。我们通过对29例ED患者进行纵向采样，整合全基因组和单细胞RNA测序，刻画了其遗传图谱，并将结果与Shwachman-Diamond综合征（SDS）——另一种易发生TP53突变的疾病——进行比较，以描绘跨疾病阶段的体细胞演化。ED的特征是TP53突变克隆的早期、强烈且反复的选择：TP53突变更为频繁、更常为多重突变，且随年龄增长的扩增比SDS更陡峭；所有TP53阴性的ED患者均为儿童。多重TP53突变的负荷超过了散发性TP53突变髓系肿瘤，且在恶性转化前即已明显。错义突变在BMF阶段占主导，而非错义突变见于恶性肿瘤患者，与双等位基因第二次打击一致，标志着p53失活呈阶段依赖性转变。除TP53外，遗传图谱显著受限，PPM1D是唯一反复出现的驱动基因。值得注意的是，尽管ERCC6L2具有DNA修复功能，但未出现ED特异性的突变特征；相反，其反映的是年龄相关过程。恶性进展伴随复杂核型、在红系祖细胞中富集的复发性5、7和12p染色体缺失以及kataegis，与分支状、红系占主导的克隆演化一致。我们的发现确立了ED作为白血病前对p53通路衰减依赖的范式。由于进展主要由p53驱动，且从最早克隆起即被纵向捕获，ED提供了一个关于TP53突变白血病如何发生和演化的模型，其意义超越罕见疾病本身。",
+      "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.09.16.26363199v1.full.pdf",
+      "paper_url": "https://doi.org/10.64898/2026.09.16.26363199",
+      "rank": 2,
+      "published_date": "2026-12-20"
+    }
+  ]
+}
