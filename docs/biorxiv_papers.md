@@ -4,6 +4,7 @@
 
 | 日期 | 页面 |
 |------|------|
+| 2026-12-22 | [查看](daily-papers/2026-12-22-biorxiv.md) |
 | 2026-12-21 | [查看](daily-papers/2026-12-21-biorxiv.md) |
 | 2026-12-20 | [查看](daily-papers/2026-12-20-biorxiv.md) |
 | 2026-12-19 | [查看](daily-papers/2026-12-19-biorxiv.md) |
