@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T02:58:52Z",
+  "generated_at": "2026-12-26T02:47:32Z",
   "source": "medrxiv",
   "source_label": "medRxiv",
-  "count": 653,
+  "count": 654,
   "chunked": true,
   "chunk_key": "dates",
   "page_size": 100,
@@ -41,7 +41,7 @@
     },
     {
       "page": 7,
-      "count": 53,
+      "count": 54,
       "api_path": "api/source/medrxiv/0007.json"
     }
   ]
