@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "source": "medrxiv",
+  "source_label": "medRxiv",
+  "count": 2,
+  "papers": [
+    {
+      "id": "99bb23a36dba180b",
+      "date": "2026-12-26",
+      "source": "medrxiv",
+      "source_label": "medRxiv",
+      "title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+      "translated_title": "从专科病例到医生风格提示词：DR. INFO Synapse 在 RheumBench 和 HealthBench 上的应用",
+      "author": "Ravichandran, S.",
+      "summary": "On RheumBench, a rheumatology benchmark of 70 diagnostic cases and 30 management questions, DR. INFO Synapse, the current release of DR. INFO, scores 51.5 overall, second of ten AI systems. Its management score under the benchmark's concise prompt, 72.6%, is the highest of the ten systems. We argue that such a score describes performance on the benchmark, not clinical utility. RheumBench poses each management question inside an instruction template. Its longer, thorough template adds 360 words, including a role, scoring rules, a worked example and a word limit. These templates do not reflect the nature of questions in practice: in DR. INFO's usage data, physicians' questions had a median of 9 words. The difference matters more for agentic systems than for language models, because an agentic system follows its own instructions as well as the benchmark's. Where the two conflict, the score is confounded by the system's prioritisation of instructions and no longer measures clinical knowledge alone. In the study, the management score of the previous version, DR. INFO 1.5, fell from 47.8% to 25.3% under the thorough template. For DR. INFO Synapse, the effect was smaller but in the same direction: its thorough management score was 8.7 points lower under the benchmark's template than under a physician-style prompt requesting the same content. Our results were obtained on a reconstruction of RheumBench, scored by three AI judges as in the study. Asked for the same content in the way a physician would ask, DR. INFO Synapse reached a thorough management score of 78.1%, above the highest published score under the benchmark's template (72.9%), although the other systems were not tested this way. On HealthBench Professional, a benchmark of real clinical questions that physicians asked AI assistants, DR. INFO Synapse scored 70.6% across all questions and 71.5% on single turn questions, comparable with Claude Fable 5 (70.6% on single turn questions) and above GPT-6.3 Astra (68.2%). We conclude that DR. INFO is among the strongest clinical AI systems, both in rheumatology (RheumBench) and on HealthBench Professional. The evaluation on RheumBench identified gaps in the product, and it also showed that agentic clinical systems, which are designed for the way physicians ask, should be evaluated with questions in that form. Under a benchmark's own template, their results reflect the benchmark's conditions rather than clinical practice, and benchmarks for agentic systems should be redesigned accordingly.",
+      "translated_summary": "在RheumBench这一包含70个诊断病例和30个管理问题的风湿病学基准测试中，DR. INFO的当前版本DR. INFO Synapse总体得分为51.5，在十个AI系统中排名第二。在基准测试的简洁提示词下，其管理部分得分为72.6%，是十个系统中最高的。我们认为，这样的分数描述的是在基准测试上的表现，而非临床效用。RheumBench将每个管理问题置于一个指令模板之中。其较长、详尽的模板增加了360个词，包括角色设定、评分规则、一个示例以及字数限制。这些模板并不反映实践中问题的性质：在DR. INFO的使用数据中，医生提问的中位词数为9个词。这一差异对智能体系统的影响大于对语言模型的影响，因为智能体系统既遵循自身指令，也遵循基准测试的指令。当二者冲突时，得分会受到系统指令优先级排序的混杂影响，而不再单独衡量临床知识。在该研究中，上一版本DR. INFO 1.5的管理得分在详尽模板下从47.8%降至25.3%。对于DR. INFO Synapse，影响较小但方向相同：在基准测试模板下，其详尽管理得分比在要求相同内容的医生风格提示词下低8.7分。我们的结果是在RheumBench的重建版本上获得的，按照研究中的方式由三名AI评审打分。当以医生提问的方式要求相同内容时，DR. INFO Synapse的详尽管理得分达到78.1%，高于基准测试模板下已公布的最高分（72.9%），尽管其他系统未以这种方式接受测试。在HealthBench Professional这一由医生向AI助手提出的真实临床问题构成的基准测试中，DR. INFO Synapse在所有问题上的得分为70.6%，在单轮问题上的得分为71.5%，与Claude Fable 5（单轮问题70.6%）相当，并高于GPT-6.3 Astra（68.2%）。我们得出结论：DR. INFO是临床AI系统中最强的之一，无论在风湿病学领域（RheumBench）还是在HealthBench Professional上均是如此。在RheumBench上的评估识别出了产品中的差距，同时也表明，为医生提问方式而设计的智能体临床系统应当以这种形式的问题进行评估。在基准测试自身的模板下，它们的结果反映的是基准测试的条件而非临床实践，因此针对智能体系统的基准测试应当据此重新设计。",
+      "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1.full.pdf",
+      "paper_url": "https://doi.org/10.64898/2026.12.23.26371389",
+      "rank": 1,
+      "published_date": "2026-12-26"
+    },
+    {
+      "id": "cadb066c8d122002",
+      "date": "2026-12-26",
+      "source": "medrxiv",
+      "source_label": "medRxiv",
+      "title": "Learning-by-Doing to Adapt a Digital Community Engagement Strategy for Reaching Zero-Dose Children in Kano State, Nigeria: A Program Case Study",
+      "translated_title": "在尼日利亚卡诺州通过边做边学调整数字社区参与策略以覆盖零剂次儿童：一个项目案例研究",
+      "author": "Ahmad K.U Nagogo, A.",
+      "summary": "The high concentrations of zero-dose (ZD) children in Kano State, Nigeria challenge equitable immunization. Some digital innovations designed to improve data timeliness and address these gaps underperform due to limited adaptability to user needs. Learning-by-doing (LxD), combining human-centered design and adaptive management offers more context-responsive solutions. Intervention and Implementation Approach: MCH-Track, a digital platform for tracking and referral for childhood vaccinations was used by 56 community mobilizers in two out of 44 local government areas (LGAs) in Kano State. We conducted a program case study from: 1) August 2024-April 2025 (initial implementation); and 2) adapted implementation (May 2025-November 2025), where LxD was incorporated to address emergent challenges. LxD included structured shadowing, after-action reviews, and change log to track adaptations. Performance was monitored using four indicators: feedback actioned, response time-to-user feedback, ease-of-use score, and ZD-tracking performance. Findings: Post-LxD, 17 issues were identified and led to 12 prioritized adaptations. All logged issues received responses, median response time declined to approximately two weeks, while community mobilizers reported higher usability of the platform (e.g., mean ease-of-use score of 4.1 out of 5). Enhanced root-cause analysis enabled trend-tracking and clearer escalation pathways for systemic issues like micro-stockouts at immunization points. Empathy tool records revealed mobilizer struggles with platform. This was immediately logged, prompting user experience redesign into a single-step process from registration-to- referral. During the LxD implementation period, an average of 33 ZD children per month were identified via MCH-Track, a substantial increase from the pre-LxD period (an average of 11 ZD children identified per month). Average referral-to-access rates improved during LxD period, rising from 44% of identified and referred ZD children accessing immunization services pre-LxD to 70% post- LxD. Conclusion: Embedding LxD within MCH-Track strengthened co-creation, streamlined workflows, and improved community mobilizer performance, demonstrating the value of adaptive management in reaching ZD children.",
+      "translated_summary": "尼日利亚卡诺州零剂次（ZD）儿童的高集中度对公平免疫接种构成挑战。一些旨在提高数据及时性并弥补这些缺口的数字创新因对用户需求的适应性有限而表现不佳。边做边学（LxD）将以人为本的设计与适应性管理相结合，提供了更具情境响应性的解决方案。干预与实施方法：MCH-Track是一个用于儿童疫苗接种追踪和转介的数字平台，由卡诺州44个地方政府区（LGA）中两个区的56名社区动员员使用。我们开展了一项项目案例研究，涵盖：1）2024年8月至2025年4月（初始实施）；以及2）适应性实施（2025年5月至2025年11月），其中引入LxD以应对新出现的挑战。LxD包括结构化影子观察、行动后回顾和变更日志以追踪调整。绩效通过四项指标进行监测：反馈处理情况、对用户反馈的响应时间、易用性评分和ZD追踪绩效。研究发现：引入LxD后，识别出17个问题并促成12项优先调整。所有记录的问题均得到回应，响应时间中位数降至约两周，同时社区动员员报告平台可用性更高（例如，平均易用性评分为4.1分（满分5分））。增强的根因分析使趋势追踪成为可能，并为免疫接种点微缺货等系统性问题提供了更清晰的升级路径。共情工具记录显示动员员在使用平台时遇到困难。该情况被立即记录，促使用户体验重新设计为从登记到转介的单步骤流程。在LxD实施期间，通过MCH-Track平均每月识别33名ZD儿童，较LxD前时期（平均每月识别11名ZD儿童）大幅增加。平均转介至获取率在LxD期间有所改善，从LxD前已识别并转介的ZD儿童中44%获得免疫接种服务上升至LxD后的70%。结论：将LxD嵌入MCH-Track增强了共同创造、简化了工作流程并提升了社区动员员绩效，证明了适应性管理在覆盖ZD儿童方面的价值。",
+      "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.10.08.26365040v1.full.pdf",
+      "paper_url": "https://doi.org/10.64898/2026.10.08.26365040",
+      "rank": 2,
+      "published_date": "2026-12-26"
+    }
+  ]
+}
