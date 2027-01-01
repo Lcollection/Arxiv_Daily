@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T03:27:35Z",
+  "generated_at": "2027-01-01T03:33:43Z",
   "page": 2,
   "page_size": 100,
   "count": 100,
-  "total_count": 659,
+  "total_count": 660,
   "dates": [
+    {
+      "date": "2026-09-20",
+      "count": 10,
+      "api_path": "api/daily/2026-09-20.json",
+      "page_path": "daily-papers/2026-09-20-arxiv.md"
+    },
     {
       "date": "2026-09-19",
       "count": 10,
@@ -599,12 +605,6 @@
       "count": 10,
       "api_path": "api/daily/2026-06-13.json",
       "page_path": "daily-papers/2026-06-13-arxiv.md"
-    },
-    {
-      "date": "2026-06-12",
-      "count": 10,
-      "api_path": "api/daily/2026-06-12.json",
-      "page_path": "daily-papers/2026-06-12-arxiv.md"
     }
   ],
   "source": "arxiv",
