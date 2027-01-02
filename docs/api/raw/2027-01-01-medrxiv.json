@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "source": "medrxiv",
+  "source_label": "medRxiv",
+  "count": 2,
+  "papers": [
+    {
+      "id": "27ebba8726395554",
+      "date": "2027-01-01",
+      "source": "medrxiv",
+      "source_label": "medRxiv",
+      "title": "White Matter Integrity Correlates with Strength of Response to Deep Brain Stimulation in Treatment-Resistant Obsessive-Compulsive Disorder",
+      "translated_title": "白质完整性与难治性强迫症深部脑刺激反应强度相关",
+      "author": "Nitcheu, G. L. T.",
+      "summary": "Background Deep brain stimulation (DBS) is effective for approximately two-thirds of patients with treatment-resistant obsessive-compulsive disorder (OCD). While prior work has emphasized the engagement of specific white matter tracts in mediating outcomes, the contribution of region-specific white matter integrity to clinical response remains unclear. Methods Twelve patients with treatment-resistant OCD underwent preoperative neuroimaging and DBS at our center. We assessed OCD severity preoperatively and at ~18 months postoperatively. We extracted mean fractional anisotropy (FA) for the anterior limb of the internal capsule (ALIC) and a control tract and used Spearmans rank correlations to evaluate associations between FA and symptom improvement. We additionally evaluated this relationship for 49 white matter bundles. Finally, we used diffusion tractography to determine endpoints connected with ALIC voxels most predictive of symptom improvement. Results Higher preoperative ALIC FA was associated with greater clinical improvement following DBS (p=0.002). This effect was specific to the ALIC and not the control tract. Hemispheric asymmetry (right>left) in ALIC FA was moderately correlated with clinical improvement. Among all 49 bundles, the right ALIC demonstrated the strongest association with clinical improvement. Streamlines passing through the ALIC voxels that most strongly correlated with outcome ended in the diencephalon and superior frontal cortex. Conclusions Baseline structural integrity of the ALIC was associated with the magnitude of clinical improvement following DBS for OCD. These findings suggest that regional variation in white matter integrity may reflect an underlying circuit disruption amenable to DBS, supporting the use of neuroimaging-based metrics as potential biomarkers in DBS treatment.",
+      "translated_summary": "背景 脑深部电刺激（DBS）对约三分之二难治性强迫症（OCD）患者有效。尽管既往研究强调特定白质束的参与介导了治疗结局，但区域特异性白质完整性对临床反应的贡献仍不明确。方法 十二名难治性OCD患者在我们中心接受了术前神经影像学检查和DBS。我们在术前及术后约18个月评估了OCD严重程度。我们提取了内囊前肢（ALIC）和一条对照束的平均各向异性分数（FA），并使用Spearman秩相关评估FA与症状改善之间的关联。我们还对49条白质束评估了这一关系。最后，我们使用弥散纤维束成像确定与最能预测症状改善的ALIC体素相连接的端点。结果 较高的术前ALIC FA与DBS后更大的临床改善相关（p=0.002）。这一效应特异于ALIC而非对照束。ALIC FA的半球不对称性（右>左）与临床改善呈中度相关。在所有49条束中，右侧ALIC与临床改善的关联最强。穿过与结局相关性最强的ALIC体素的流线终止于间脑和上额叶皮层。结论 ALIC的基线结构完整性与OCD患者DBS后临床改善的幅度相关。这些发现表明，白质完整性的区域变异可能反映了一种适合DBS治疗的潜在环路破坏，支持将基于神经影像学的指标用作DBS治疗中的潜在生物标志物。",
+      "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.05.11.26352565v1.full.pdf",
+      "paper_url": "https://doi.org/10.64898/2026.05.11.26352565",
+      "rank": 1,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": "2e3b85daa4a8e377",
+      "date": "2027-01-01",
+      "source": "medrxiv",
+      "source_label": "medRxiv",
+      "title": "Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022-2026",
+      "translated_title": "废水监测与州级COVID-19住院入院预测对站点损失的稳健性，美国，2022-2026年",
+      "author": "Ansah, E.",
+      "summary": "Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking. We built a 2-stage Bayesian model from public data for 45 states and compared weekly forecasts of admissions 1-3 weeks ahead with and without wastewater, with wastewater data restricted to what would have been published by each forecast date, from October 2023 to May 2026. Wastewater reduced forecast error by 3%-5%, and by up to 10% when admissions were rising or falling. The median 12-day delay in publishing wastewater results cost about one third of this gain. When the latest 4 weeks of hospital data were withheld, wastewater reduced error by 15%-17%. Removing half the sampling sites kept most of the benefit. Wastewater is a modest addition to routine forecasts and a valuable backup when hospital reporting fails, and faster publication would increase its value.",
+      "translated_summary": "近期美国研究发现，废水数据并未明显改善COVID-19住院入院预测，而废水监测网络正在萎缩。我们利用45个州的公开数据构建了一个两阶段贝叶斯模型，比较了提前1至3周的每周入院预测在有和无废水数据情况下的表现，其中废水数据仅限于各预测日期本应已发布的内容，时间范围为2023年10月至2026年5月。废水数据将预测误差降低了3%-5%，在入院人数上升或下降时降幅可达10%。废水结果发布的中位延迟为12天，损失了约三分之一的这一增益。当最近4周的医院数据被隐去时，废水数据将误差降低了15%-17%。移除一半采样点后仍保留了大部分收益。废水数据是对常规预测的适度补充，也是医院报告失效时的宝贵后备手段，更快的发布将提升其价值。",
+      "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371482v1.full.pdf",
+      "paper_url": "https://doi.org/10.64898/2026.12.25.26371482",
+      "rank": 2,
+      "published_date": "2027-01-01"
+    }
+  ]
+}

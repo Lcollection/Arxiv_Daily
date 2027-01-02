@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T03:33:43Z",
+  "generated_at": "2027-01-02T03:07:11Z",
   "page": 6,
   "page_size": 100,
   "count": 100,
-  "total_count": 660,
+  "total_count": 661,
   "dates": [
+    {
+      "date": "2025-02-18",
+      "count": 107,
+      "api_path": "api/daily/2025-02-18.json",
+      "page_path": "daily-papers/2025-02-18-biorxiv.md"
+    },
     {
       "date": "2025-02-17",
       "count": 251,
@@ -599,12 +605,6 @@
       "count": 185,
       "api_path": "api/daily/2024-11-07.json",
       "page_path": "daily-papers/2024-11-07-biorxiv.md"
-    },
-    {
-      "date": "2024-11-06",
-      "count": 183,
-      "api_path": "api/daily/2024-11-06.json",
-      "page_path": "daily-papers/2024-11-06-biorxiv.md"
     }
   ],
   "source": "biorxiv",
